@@ -1,0 +1,2 @@
+# study-buddy
+Gen-AI
